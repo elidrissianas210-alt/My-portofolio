@@ -1,0 +1,87 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#0b0b0c"/>
+  <rect x="0" y="0" width="1600" height="86" fill="#282828"/>
+  <rect x="126" y="21" width="254" height="44" rx="6" fill="#4a4a4a"/>
+  <circle cx="153" cy="43" r="9" stroke="white" stroke-width="4"/>
+  <path d="M160 50L170 60" stroke="white" stroke-width="4" stroke-linecap="round"/>
+  <text x="192" y="51" fill="#bdbdbd" font-family="Inter, Arial" font-size="24">Search...</text>
+  <rect x="0" y="86" width="86" height="914" fill="#171717"/>
+  <rect x="0" y="190" width="86" height="58" fill="#555"/>
+  <circle cx="43" cy="128" r="26" fill="#fff"/>
+  <circle cx="43" cy="128" r="20" fill="#181818"/>
+  <path d="M31 154H55" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <path d="M22 218L43 201L64 218V242H29V218Z" stroke="#fff" stroke-width="4"/>
+  <path d="M28 410H58V435H28V410Z" stroke="#fff" stroke-width="4"/>
+  <path d="M28 575H58V600H28V575Z" stroke="#fff" stroke-width="4"/>
+  <path d="M28 738H58V767H28V738Z" stroke="#fff" stroke-width="4"/>
+  <rect x="118" y="156" width="1400" height="74" rx="7" fill="#111"/>
+  <rect x="1357" y="165" width="165" height="42" rx="5" fill="#79bff4"/>
+  <text x="1392" y="193" fill="#08111b" font-family="Inter, Arial" font-size="20" font-weight="700">Download</text>
+  <g>
+    <rect x="118" y="252" width="458" height="106" rx="4" fill="#252525"/>
+    <rect x="118" y="252" width="458" height="106" rx="4" stroke="#161616"/>
+    <rect x="520" y="252" width="56" height="82" fill="#121212"/>
+    <path d="M548 269a27 27 0 1 1-20 45" stroke="#10bfae" stroke-width="9"/>
+    <path d="M548 269a27 27 0 0 1 24 39" stroke="#f59e0b" stroke-width="9"/>
+    <text x="135" y="299" fill="white" font-family="Inter, Arial" font-size="22" font-weight="700">12.23</text>
+    <text x="135" y="337" fill="white" font-family="Inter, Arial" font-size="22" font-weight="700">Emails sent</text>
+    <text x="525" y="348" fill="white" font-family="Inter, Arial" font-size="22" font-weight="800">+22%</text>
+  </g>
+  <g>
+    <rect x="590" y="252" width="458" height="106" rx="4" fill="#252525"/>
+    <rect x="995" y="252" width="53" height="82" fill="#121212"/>
+    <path d="M1021 274a27 27 0 1 1-20 45" stroke="#b7d8f5" stroke-width="9"/>
+    <path d="M1021 274a27 27 0 0 1 23 39" stroke="#f4a8a8" stroke-width="9"/>
+    <text x="607" y="299" fill="white" font-family="Inter, Arial" font-size="22" font-weight="700">12.23</text>
+    <text x="607" y="337" fill="white" font-family="Inter, Arial" font-size="22" font-weight="700">Emails sent</text>
+    <text x="1008" y="348" fill="white" font-family="Inter, Arial" font-size="22" font-weight="800">-34%</text>
+  </g>
+  <g>
+    <rect x="1062" y="252" width="458" height="106" rx="4" fill="#252525"/>
+    <rect x="1464" y="252" width="56" height="82" fill="#121212"/>
+    <path d="M1492 274a27 27 0 1 1-20 45" stroke="#3182bd" stroke-width="9"/>
+    <path d="M1492 274a27 27 0 0 1 24 39" stroke="#ef233c" stroke-width="9"/>
+    <text x="1079" y="299" fill="white" font-family="Inter, Arial" font-size="22" font-weight="700">12.23</text>
+    <text x="1079" y="337" fill="white" font-family="Inter, Arial" font-size="22" font-weight="700">Emails sent</text>
+    <text x="1470" y="348" fill="white" font-family="Inter, Arial" font-size="22" font-weight="800">+22%</text>
+  </g>
+  <rect x="118" y="392" width="1000" height="520" rx="6" fill="#1c1c1c"/>
+  <rect x="118" y="392" width="1000" height="96" fill="#252525"/>
+  <text x="138" y="445" fill="#d681ff" font-family="Inter, Arial" font-size="28" font-weight="800">Revenue Generated</text>
+  <text x="138" y="485" fill="white" font-family="Inter, Arial" font-size="20" font-weight="700">$59,342.32</text>
+  <g stroke="#303030" stroke-width="2">
+    <path d="M180 820H990"/>
+    <path d="M180 760H990"/>
+    <path d="M180 700H990"/>
+    <path d="M180 640H990"/>
+    <path d="M180 580H990"/>
+    <path d="M180 520H990"/>
+    <path d="M250 520V840"/>
+    <path d="M340 520V840"/>
+    <path d="M430 520V840"/>
+    <path d="M520 520V840"/>
+    <path d="M610 520V840"/>
+    <path d="M700 520V840"/>
+    <path d="M790 520V840"/>
+    <path d="M880 520V840"/>
+  </g>
+  <polyline points="180,526 260,650 350,610 440,650 530,570 610,500 700,760 790,742 880,735 960,595 1035,560" fill="none" stroke="#55d6ca" stroke-width="5"/>
+  <polyline points="180,635 260,790 350,756 440,770 530,725 610,650 700,858 790,800 880,850 960,742 1035,705" fill="none" stroke="#f9ae1b" stroke-width="5"/>
+  <polyline points="180,710 260,880 350,864 440,900 530,830 610,780 700,895 790,884 880,890 960,775 1035,730" fill="none" stroke="#fff24b" stroke-width="5"/>
+  <rect x="1132" y="392" width="350" height="76" rx="6" fill="#252525"/>
+  <text x="1152" y="442" fill="#d681ff" font-family="Inter, Arial" font-size="28" font-weight="800">Recent Transactions</text>
+  <g font-family="Inter, Arial" font-size="20" font-weight="800" fill="white">
+    <rect x="1132" y="478" width="350" height="68" rx="5" fill="#252525"/>
+    <rect x="1410" y="493" width="58" height="42" rx="6" fill="#ff4139"/>
+    <text x="1150" y="512">01e4dsaewf</text><text x="1150" y="536" font-size="18">Anas</text><text x="1290" y="524">2026-01-01</text><text x="1418" y="520" font-size="18">$34.91</text>
+    <rect x="1132" y="558" width="350" height="68" rx="5" fill="#252525"/>
+    <rect x="1410" y="573" width="58" height="42" rx="6" fill="#ff4139"/>
+    <text x="1150" y="592">01e4dsaewf</text><text x="1150" y="616" font-size="18">Anas</text><text x="1290" y="604">2026-01-01</text><text x="1418" y="600" font-size="18">$34.91</text>
+    <rect x="1132" y="638" width="350" height="68" rx="5" fill="#252525"/>
+    <rect x="1410" y="653" width="58" height="42" rx="6" fill="#ff4139"/>
+    <text x="1150" y="672">01e4dsaewf</text><text x="1150" y="696" font-size="18">Anas</text><text x="1290" y="684">2026-01-01</text><text x="1418" y="680" font-size="18">$34.91</text>
+    <rect x="1132" y="718" width="350" height="68" rx="5" fill="#252525"/>
+    <rect x="1410" y="733" width="58" height="42" rx="6" fill="#ff4139"/>
+    <text x="1150" y="752">01e4dsaewf</text><text x="1150" y="776" font-size="18">Anas</text><text x="1290" y="764">2026-01-01</text><text x="1418" y="760" font-size="18">$34.91</text>
+  </g>
+</svg>

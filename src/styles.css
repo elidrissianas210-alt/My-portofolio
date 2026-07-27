@@ -1,0 +1,132 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+  font-family: "Outfit", sans-serif;
+  background: #131313;
+  color: #e2e2e2;
+  scroll-behavior: smooth;
+  scroll-padding-top: 96px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #131313;
+  overflow-x: hidden;
+}
+
+section[id] {
+  scroll-margin-top: 96px;
+}
+
+::selection {
+  background: #00deff;
+  color: #00363f;
+}
+
+.section-padding {
+  padding: 10rem 5vw;
+}
+
+.glass-panel {
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(10px);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+.font-display {
+  font-family: "Outfit", sans-serif;
+}
+
+.font-mono-label {
+  font-family: "Outfit", sans-serif;
+}
+
+.hero-gradient {
+  background: radial-gradient(circle at 50% 48%, rgba(0, 217, 250, 0.08) 0%, transparent 68%);
+}
+
+.text-glow {
+  text-shadow: 0 0 24px rgba(0, 217, 250, 0.42);
+}
+
+.hero-stroke-title {
+  position: relative;
+  display: inline-block;
+  color: #131313;
+  white-space: nowrap;
+  -webkit-text-stroke: 0.03em #383d52;
+}
+
+.hero-stroke-title::before {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  max-width: 100%;
+  overflow: hidden;
+  border-right: 2px solid #00d9fa;
+  color: #00d9fa;
+  content: attr(data-text);
+  white-space: nowrap;
+  -webkit-text-stroke: 0;
+  animation: heroTextReveal 6s linear infinite;
+}
+
+@keyframes heroTextReveal {
+  0%,
+  10%,
+  100% {
+    width: 0;
+  }
+
+  70%,
+  90% {
+    width: 100%;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-stroke-title {
+    font-size: clamp(2.7rem, 11vw, 4rem) !important;
+  }
+}
+
+.container-wide {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.sharp-link {
+  position: relative;
+}
+
+.sharp-link::after {
+  position: absolute;
+  left: 0;
+  bottom: -0.35rem;
+  width: 0;
+  height: 1px;
+  background: #00d9fa;
+  content: "";
+  transition: width 220ms ease;
+}
+
+.sharp-link:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .section-padding {
+    padding: 6.5rem 1.25rem;
+  }
+}

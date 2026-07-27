@@ -1,0 +1,15 @@
+<svg width="980" height="240" viewBox="0 0 980 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Anas Elidrissi full logo</title>
+  <desc id="desc">AE monogram with Anas Elidrissi wordmark.</desc>
+  <rect x="24" y="24" width="192" height="192" rx="48" fill="#0B0F14"/>
+  <rect x="24.75" y="24.75" width="190.5" height="190.5" rx="47.25" stroke="#F5F7FB" stroke-opacity="0.1" stroke-width="1.5"/>
+  <path d="M65 157L102 75H121L84 157H65Z" fill="#F5F7FB"/>
+  <path d="M137 157L104 75H123L156 157H137Z" fill="#F5F7FB"/>
+  <path d="M91 128H138L144 143H85L91 128Z" fill="#00D9FA"/>
+  <path d="M154 75H184V92H154V75Z" fill="#F5F7FB"/>
+  <path d="M154 109H181V126H154V109Z" fill="#F5F7FB"/>
+  <path d="M154 140H184V157H154V140Z" fill="#F5F7FB"/>
+  <path d="M142 75H160V157H142V75Z" fill="#F5F7FB"/>
+  <text x="258" y="125" fill="#F5F7FB" font-family="Outfit, Inter, ui-sans-serif, system-ui, sans-serif" font-size="58" font-weight="800" letter-spacing="-2.5">Anas Elidrissi</text>
+  <text x="260" y="165" fill="#00D9FA" font-family="Outfit, Inter, ui-sans-serif, system-ui, sans-serif" font-size="17" font-weight="700" letter-spacing="5">FULL STACK DEVELOPER</text>
+</svg>

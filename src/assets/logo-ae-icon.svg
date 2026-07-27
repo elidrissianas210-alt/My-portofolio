@@ -1,0 +1,13 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">AE icon logo</title>
+  <desc id="desc">Minimal geometric AE monogram for Anas Elidrissi.</desc>
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="#0B0F14"/>
+  <rect x="24.75" y="24.75" width="462.5" height="462.5" rx="111.25" stroke="#F5F7FB" stroke-opacity="0.1" stroke-width="1.5"/>
+  <path d="M117 358L205.5 154H250L161.5 358H117Z" fill="#F5F7FB"/>
+  <path d="M290 358L211.5 154H256L334.5 358H290Z" fill="#F5F7FB"/>
+  <path d="M178 284H285L299 320H164L178 284Z" fill="#00D9FA"/>
+  <path d="M330 154H397V193H330V154Z" fill="#F5F7FB"/>
+  <path d="M330 236H389V275H330V236Z" fill="#F5F7FB"/>
+  <path d="M330 319H397V358H330V319Z" fill="#F5F7FB"/>
+  <path d="M301 154H342V358H301V154Z" fill="#F5F7FB"/>
+</svg>

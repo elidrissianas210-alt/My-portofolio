@@ -1,0 +1,75 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#f7f9fc"/>
+  <rect x="0" y="0" width="305" height="1000" fill="white"/>
+  <rect x="18" y="24" width="205" height="70" rx="18" fill="white" stroke="#dfe7f1"/>
+  <rect x="34" y="36" width="48" height="48" rx="14" fill="#e8faee" stroke="#bce8c8"/>
+  <text x="51" y="66" font-family="Outfit, Arial" font-size="18" font-weight="900" fill="#31c75b">R</text>
+  <text x="94" y="56" font-family="Outfit, Arial" font-size="20" font-weight="900" fill="#05070d">RENTSPOT</text>
+  <text x="94" y="78" font-family="Outfit, Arial" font-size="12" font-weight="900" letter-spacing="2" fill="#9aa7b8">ADMIN</text>
+  <rect x="18" y="122" width="268" height="92" rx="18" fill="#f8fbff" stroke="#dfe7f1"/>
+  <text x="36" y="151" font-family="Outfit, Arial" font-size="13" font-weight="900" letter-spacing="4" fill="#9aa7b8">WORKSPACE</text>
+  <text x="86" y="188" font-family="Outfit, Arial" font-size="16" font-weight="900" fill="#253247">Admin Control</text>
+  <text x="26" y="260" font-family="Outfit, Arial" font-size="13" font-weight="900" letter-spacing="4" fill="#9aa7b8">PAGES</text>
+  <g font-family="Outfit, Arial" font-size="16" font-weight="800" fill="#65738a">
+    <rect x="18" y="278" width="248" height="70" rx="18" fill="#eaf9ee" stroke="#d5f1dd"/>
+    <rect x="34" y="294" width="40" height="40" rx="12" fill="white"/>
+    <text x="86" y="320" fill="#31c75b">Dashboard</text>
+    <text x="86" y="392">Sports</text>
+    <text x="86" y="466">Stadiums</text>
+    <text x="86" y="540">Reservations</text>
+    <text x="86" y="614">Payments</text>
+    <text x="86" y="688">Users</text>
+    <text x="86" y="762">Reviews</text>
+    <text x="86" y="836">Contact Messages</text>
+    <rect x="18" y="874" width="248" height="70" rx="18" fill="#eaf9ee"/>
+    <text x="86" y="916" fill="#31c75b">Settings</text>
+  </g>
+  <text x="342" y="54" font-family="Outfit, Arial" font-size="14" font-weight="900" letter-spacing="5" fill="#1266ff">RENTSPOT ADMIN</text>
+  <text x="342" y="102" font-family="Outfit, Arial" font-size="42" font-weight="900" fill="#05070d">Dashboard</text>
+  <rect x="900" y="45" width="360" height="52" rx="18" fill="white" stroke="#dfe7f1"/>
+  <text x="922" y="76" font-family="Outfit, Arial" font-size="15" fill="#8a99ad">Search users, stadiums, reservations...</text>
+  <circle cx="1288" cy="70" r="26" fill="white" stroke="#dfe7f1"/>
+  <circle cx="1318" cy="49" r="14" fill="#ff3d3d"/>
+  <text x="1310" y="54" font-family="Outfit, Arial" font-size="12" font-weight="900" fill="white">26</text>
+  <rect x="1342" y="45" width="224" height="52" rx="22" fill="white" stroke="#dfe7f1"/>
+  <circle cx="1374" cy="71" r="21" fill="#1266ff"/>
+  <text x="1368" y="78" font-family="Outfit, Arial" font-size="17" font-weight="900" fill="white">E</text>
+  <text x="1410" y="76" font-family="Outfit, Arial" font-size="16" font-weight="900" fill="#253247">Elidrissi Admin</text>
+  <rect x="342" y="135" width="805" height="278" rx="24" fill="url(#hero)"/>
+  <text x="378" y="212" font-family="Outfit, Arial" font-size="42" font-weight="900" fill="#05070d">Hello Admin,</text>
+  <text x="378" y="262" font-family="Outfit, Arial" font-size="19" font-weight="700" fill="#253247">Welcome to your RENTSPOT dashboard. Monitor bookings, payments, and</text>
+  <text x="378" y="295" font-family="Outfit, Arial" font-size="19" font-weight="700" fill="#253247">stadium activity with a clean daily overview.</text>
+  <rect x="378" y="328" width="186" height="50" rx="12" fill="#06101d"/>
+  <text x="401" y="360" font-family="Outfit, Arial" font-size="16" font-weight="900" fill="white">View Reservations</text>
+  <rect x="577" y="328" width="113" height="50" rx="12" fill="white" fill-opacity="0.75"/>
+  <text x="611" y="360" font-family="Outfit, Arial" font-size="15" font-weight="900" fill="#253247">1 pending</text>
+  <rect x="702" y="328" width="86" height="50" rx="12" fill="white" fill-opacity="0.75"/>
+  <text x="728" y="360" font-family="Outfit, Arial" font-size="15" font-weight="900" fill="#253247">7 paid</text>
+  <rect x="1175" y="135" width="392" height="424" rx="24" fill="white" stroke="#dfe7f1"/>
+  <text x="1207" y="198" font-family="Outfit, Arial" font-size="29" font-weight="900" fill="#05070d">Focus for You</text>
+  <circle cx="1460" cy="192" r="22" fill="#edf2f8"/><circle cx="1515" cy="192" r="22" fill="#dfe7f1"/>
+  <text x="1207" y="274" font-family="Outfit, Arial" font-size="28" font-weight="900" fill="#253247">Review pending</text>
+  <text x="1207" y="308" font-family="Outfit, Arial" font-size="28" font-weight="900" fill="#253247">bookings before peak</text>
+  <text x="1207" y="342" font-family="Outfit, Arial" font-size="28" font-weight="900" fill="#253247">hours</text>
+  <text x="1207" y="388" font-family="Outfit, Arial" font-size="18" font-weight="700" fill="#56667c">You have 1 pending reservations and 7</text>
+  <text x="1207" y="421" font-family="Outfit, Arial" font-size="18" font-weight="700" fill="#56667c">paid payments waiting in the admin</text>
+  <text x="1207" y="454" font-family="Outfit, Arial" font-size="18" font-weight="700" fill="#56667c">workflow.</text>
+  <rect x="1207" y="488" width="134" height="42" rx="12" fill="white" stroke="#dfe7f1"/>
+  <text x="1226" y="515" font-family="Outfit, Arial" font-size="16" font-weight="900" fill="#253247">Review Now</text>
+  <g font-family="Outfit, Arial">
+    <rect x="342" y="590" width="392" height="158" rx="22" fill="white" stroke="#dfe7f1"/><circle cx="397" cy="669" r="32" fill="#fff6de"/><text x="446" y="632" font-size="17" font-weight="800" fill="#334155">Pending Reservations</text><text x="446" y="720" font-size="40" font-weight="900" fill="#05070d">1</text><text x="680" y="722" font-size="16" font-weight="900" fill="#31c75b">Live</text>
+    <rect x="760" y="590" width="392" height="158" rx="22" fill="white" stroke="#dfe7f1"/><circle cx="815" cy="669" r="32" fill="#e8faee"/><text x="864" y="632" font-size="17" font-weight="800" fill="#334155">Confirmed Reservations</text><text x="864" y="720" font-size="40" font-weight="900" fill="#05070d">1</text><text x="1098" y="722" font-size="16" font-weight="900" fill="#31c75b">Live</text>
+    <rect x="1175" y="590" width="392" height="158" rx="22" fill="white" stroke="#dfe7f1"/><circle cx="1230" cy="669" r="32" fill="#e8f1ff"/><text x="1279" y="632" font-size="17" font-weight="800" fill="#334155">Paid Payments</text><text x="1279" y="720" font-size="40" font-weight="900" fill="#05070d">7</text><text x="1514" y="722" font-size="16" font-weight="900" fill="#31c75b">Live</text>
+    <rect x="342" y="776" width="286" height="144" rx="22" fill="white" stroke="#dfe7f1"/><rect x="365" y="800" width="62" height="62" rx="16" fill="#e8f1ff"/><text x="447" y="817" font-size="16" font-weight="800" fill="#65738a">Total Users</text><text x="447" y="866" font-size="34" font-weight="900" fill="#05070d">9</text>
+    <rect x="654" y="776" width="286" height="144" rx="22" fill="white" stroke="#dfe7f1"/><rect x="677" y="800" width="62" height="62" rx="16" fill="#d8fbff"/><text x="759" y="817" font-size="16" font-weight="800" fill="#65738a">Total Stadiums</text><text x="759" y="866" font-size="34" font-weight="900" fill="#05070d">8</text>
+    <rect x="966" y="776" width="286" height="144" rx="22" fill="white" stroke="#dfe7f1"/><rect x="989" y="800" width="62" height="62" rx="16" fill="#e8faee"/><text x="1071" y="817" font-size="16" font-weight="800" fill="#65738a">Total Reservations</text><text x="1071" y="866" font-size="34" font-weight="900" fill="#05070d">18</text>
+    <rect x="1278" y="776" width="286" height="144" rx="22" fill="white" stroke="#dfe7f1"/><rect x="1301" y="800" width="62" height="62" rx="16" fill="#fff6de"/><text x="1383" y="817" font-size="16" font-weight="800" fill="#65738a">Total Revenue</text><text x="1383" y="866" font-size="34" font-weight="900" fill="#05070d">$4...</text>
+  </g>
+  <defs>
+    <linearGradient id="hero" x1="342" y1="135" x2="1147" y2="413" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe0bd"/>
+      <stop offset="0.55" stop-color="#eef7d5"/>
+      <stop offset="1" stop-color="#b7facf"/>
+    </linearGradient>
+  </defs>
+</svg>
